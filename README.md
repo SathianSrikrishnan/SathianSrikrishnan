@@ -1,39 +1,27 @@
-  # Sathian
+## Sathian S.
 
-  Entrepreneur building at the intersection of AI and crypto. Learning software development by shipping real projects.
-  Documenting the journey.
+Building on Solana. Full-stack builder shipping smart contracts, cNFTs, and web3 applications.
 
-  ## Current Focus
+### Tooth Fairy Network
+Multi-depositor escrow contract deployed on **Solana mainnet** — gifting SOL to the next generation.
 
-  - **AI Agent Systems** — Building memory architectures and agent workflows for personal augmentation, and private clients
-  - **Development Environment** — Setting up Docker-based isolated environments for reproducible builds
-  - **Personal Infrastructure** — Creating tools that augment how I think and work
-  - **Smart Contract Basics**- exploring Real World Applications of ZKPs
+| | |
+|---|---|
+| Live app | [toothfairy.network](https://toothfairy.network) |
+| Escrow contract | [`FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC`](https://solscan.io/account/FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC) |
+| Contract source | [toothfairy-contracts](https://github.com/SathianSrikrishnan/toothfairy-contracts) |
+| Stack | Anchor · Rust · Next.js · Metaplex Bubblegum (cNFTs) |
 
-  ## What I'm Learning
+**8 on-chain instructions** — deposit, time-locked withdraw, multi-depositor support, guardian transfer, server-assisted minting, emergency controls.
 
-  Working through AI agent frameworks and studying builders like Daniel Miessler who connect their projects with a
-  coherent philosophy. Less theory, more building.
+### Other Work
+- [sathian.ai](https://sathian.ai) — Personal hub & portfolio
+- [BTC Cultural Atlas](https://btc.sathian.ai) — Interactive Bitcoin history explorer
+- [ClinicalGuard](https://github.com/SathianSrikrishnan/ClinicalGuard) — AI clinical coding validation (LangGraph + Claude, UofT Hackathon)
 
-  ## Projects
+### Stack
+`Rust` · `Anchor` · `Solana` · `TypeScript` · `Next.js` · `React` · `Python` · `LangChain` · `Supabase`
 
-  | Project | Description |
-  |---------|-------------|
-  | Client Work | AI agent and memory systems for web3 projects |
-  | Personal Site | In progress |
-  | Kai | Personal AI infrastructure experiments |
+---
 
-  ## Philosophy
-
-  I believe AI should augment human capability, not replace it. The best way to understand these tools is to build with
-  them daily.
-
-  ## Connect
-
-  - Website: coming soon
-  - X: @_sathian_
-  - Email: kai.sathians@gmail.com
-
-  ---
-
-  *Building in public. Learning by doing.*
+[@_sathian_](https://twitter.com/_sathian_) · [sathian.ai](https://sathian.ai)
