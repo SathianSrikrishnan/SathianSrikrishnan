@@ -1,30 +1,24 @@
 ## Sathian S.
 
-Founder building on Solana. Using AI-augmented development to ship real products on-chain.
+Founder building consumer products, local service businesses, and practical AI workflows.
 
-I'm learning to build and focused around the intersection of crypto and AI — where the agent helps you build and the founder drives the vision.
+### Core Ventures
 
-### Tooth Fairy Network — Live on Solana Mainnet
-A platform for gifting SOL to the next generation. Multi-depositor escrow contract with time-locked withdrawals.
+1. **Tooth Fairy Bank & Tooth Fairy Network** ([toothfairybank.com](https://toothfairybank.com) | [toothfairy.network](https://toothfairy.network))
+   Family keepsake and savings platform built around childhood milestones, backed by a live Solana mainnet escrow contract ([toothfairy-contracts](https://github.com/SathianSrikrishnan/toothfairy-contracts), [`FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC`](https://solscan.io/account/FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC)).
 
-| | |
-|---|---|
-| Live app | [toothfairy.network](https://toothfairy.network) |
-| Escrow contract | [`FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC`](https://solscan.io/account/FqCSNerRsjdxamLyiyTvqiGKZ4vnfYngLUuTKtSi7RTC) |
-| Contract source | [toothfairy-contracts](https://github.com/SathianSrikrishnan/toothfairy-contracts) |
-| Stack | Anchor · Rust · Next.js · Metaplex Bubblegum (cNFTs) |
+2. **Homeland Contractors & Homeland AI** ([homeland.contractors](https://homeland.contractors))
+   Property maintenance business paired with an AI quote tool, local SEO, and operator automation.
 
-8 on-chain instructions — deposit, time-locked withdraw, multi-depositor support, guardian transfer, server-assisted minting, emergency controls.
+3. **sathian.ai** ([sathian.ai](https://sathian.ai))
+   Founder hub, public build proofs ([proof-of-growth](https://github.com/SathianSrikrishnan/proof-of-growth)), and experiments in bounded AI automation.
 
-### Other Projects
-- [sathian.ai](https://sathian.ai) — Personal hub, portfolio, and AI-powered tools
-- [BTC Cultural Atlas](https://btc.sathian.ai) — Interactive Bitcoin history explorer
-- [ClinicalGuard](https://github.com/SathianSrikrishnan/ClinicalGuard) — AI clinical coding validation (LangGraph + Claude, UofT Healthcare AI Hackathon)
-- [Seasons of Wonder](https://github.com/SathianSrikrishnan/Seasons-of-wonder) — Interactive storybook for my children
-
-### How I Build
-I use AI-augmented development — Claude Code as my technical co-pilot, writing and auditing code while I drive product decisions, architecture, and business strategy. This is the future of software: founders who can ship without a 10-person eng team.
+### Selected Past Builds (Archived)
+- [BTC Cultural Atlas](https://btc.sathian.ai) - Interactive Bitcoin history explorer
+- [ClinicalGuard](https://github.com/SathianSrikrishnan/ClinicalGuard) - AI clinical coding validation (UofT Healthcare AI Hackathon)
+- [Seasons of Wonder](https://github.com/SathianSrikrishnan/Seasons-of-wonder) - Interactive storybook for my children
+- [AgentTab](https://github.com/SathianSrikrishnan/agenttab-monad) - Bounded x402 payments for AI agents on Monad
 
 ---
 
-[@_sathian_](https://twitter.com/_sathian_) · [sathian.ai](https://sathian.ai)
+[@_sathian_](https://twitter.com/_sathian_) | [sathian.ai](https://sathian.ai)
